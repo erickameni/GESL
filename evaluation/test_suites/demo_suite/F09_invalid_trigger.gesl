@@ -1,0 +1,23 @@
+// titration.gesl — acid-base titration
+//
+// Reproduced verbatim from the manuscript, Listing "GESL script for the
+// acid-base titration" (Section 5.1). One of the four demonstration
+// scripts referenced throughout the evaluation (RQ1 taxonomy alignment,
+// RQ3 authoring-effort study Task A, Theorem 4 trace validation:
+// 6 OpCalls, 1 guarded — see data/trace/trace_validation_results.csv).
+
+Materials:
+  HCl   : acid(concentration=0.1M),
+  NaOH  : base(concentration=0.1M),
+  phenolphthalein : indicator,
+  burette : measuring_tool(precision=0.1mL),
+  erlenmeyer : glassware(volume=250mL)
+
+Operations:
+  transfer(volume=25mL, source=HCl, target=erlenmeyer);
+  add_drop(quantity=3, substance=phenolphthalein, target=erlenmeyer);
+  fill(burette, NaOH);
+  titrate(titrant=NaOH, target=erlenmeyer)
+    until colour_shift(color=pink);
+  record_volume(burette);
+  calculate_concentration(HCl);

@@ -1,0 +1,7 @@
+metric,original_benchmark_30case,external_benchmark_20case
+category_accuracy,1.0,1.0
+line_localization_accuracy,1.0,1.0
+false_negative_rate,0.0,0.0
+false_positive_rate,0.0,0.0
+n_fault_cases,30,20
+n_control_cases,10,5

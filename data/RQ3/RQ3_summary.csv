@@ -1,0 +1,4 @@
+metric,gesl_mean,csharp_mean,ratio_csharp_over_gesl,wilcoxon_n_pairs,wilcoxon_p_two_tailed
+completion_time_min,26.25,102.5,3.90,4,0.125
+loc,27.0,427.5,15.83,4,0.125
+errors,1.0,4.5,4.5,4,0.125

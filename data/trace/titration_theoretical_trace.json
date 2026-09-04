@@ -1,0 +1,935 @@
+[
+  {
+    "step_id": 0,
+    "type": "exec",
+    "op": "transfer",
+    "args": [
+      "25mL",
+      "HCl",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 1,
+    "type": "exec",
+    "op": "add_drop",
+    "args": [
+      "3",
+      "phenolphthalein",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 2,
+    "type": "exec",
+    "op": "fill",
+    "args": [
+      "burette",
+      "NaOH"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 3,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 4,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 5,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 6,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 7,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 8,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 9,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 10,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 11,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 12,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 13,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 14,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 15,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 16,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 17,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 18,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 19,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 20,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 21,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 22,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 23,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 24,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 25,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 26,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 27,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 28,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 29,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 30,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 31,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 32,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 33,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 34,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 35,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 36,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 37,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 38,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 39,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 40,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 41,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 42,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 43,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 44,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 45,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 46,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 47,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 48,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 49,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 50,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 51,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 52,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 53,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 54,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 55,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 56,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 57,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 58,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 59,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 60,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 61,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 62,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 63,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 64,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 65,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 66,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 67,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 68,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 69,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 70,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 71,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 72,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 73,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 74,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 75,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 76,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 77,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 78,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 79,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 80,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 81,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 82,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 83,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 84,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 85,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 86,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 87,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 88,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 89,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 90,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 91,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 92,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 93,
+    "type": "exec",
+    "op": "titrate",
+    "args": [
+      "NaOH",
+      "erlenmeyer"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 94,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": false
+  },
+  {
+    "step_id": 95,
+    "type": "holds",
+    "op": "visual_change",
+    "args": [
+      "pink"
+    ],
+    "result": true
+  },
+  {
+    "step_id": 96,
+    "type": "exec",
+    "op": "record_volume",
+    "args": [
+      "burette"
+    ],
+    "result": null
+  },
+  {
+    "step_id": 97,
+    "type": "exec",
+    "op": "calculate_concentration",
+    "args": [
+      "HCl"
+    ],
+    "result": null
+  }
+]

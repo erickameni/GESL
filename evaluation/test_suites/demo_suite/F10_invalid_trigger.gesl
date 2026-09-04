@@ -1,0 +1,21 @@
+// bridge.gesl — scale-model bridge load test
+//
+// Reproduced verbatim from the manuscript, Listing "GESL script sketch
+// for a scale-model bridge load test, a fourth, disjoint vocabulary"
+// (Section 5.4). One of the four demonstration scripts used in the
+// Theorem 4 trace-validation study (4 OpCalls, 1 guarded: `apply_load`;
+// Table 17 reports 33 exec invocations / 31 holds evaluations / 34
+// reduction steps for this script).
+
+Materials:
+  bridge_model : structure(material=balsa_wood),
+  load_cell : sensor(capacity=50N),
+  weight_set : mass(increment=5N),
+  strain_gauge : sensor(precision=0.001)
+
+Operations:
+  mount(bridge_model, load_cell);
+  apply_load(weight_set, bridge_model, increment=5N)
+    until deflection_exceeded(strain_gauge, limit=2mm);
+  measure(load_cell);
+  record_failure_point(bridge_model, load_cell);

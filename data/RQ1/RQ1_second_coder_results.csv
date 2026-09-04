@@ -1,0 +1,25 @@
+scenario_id,domain_category,original_coding_team,second_coder_coding,gap_category_if_0,disagreement
+S01,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S02,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S03,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S04,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S05,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S06,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S07,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S08,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S09,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S10,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,0,,1
+S11,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S12,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S13,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S14,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S15,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S16,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S17,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S18,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S19,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S20,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),1,1,,0
+S21,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),0,0,gap_concurrency,0
+S22,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),0,0,gap_concurrency,0
+S23,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),0,0,gap_probabilistic,0
+S24,natural_sciences/social_sciences/history/engineering/medical_education (unspecified per-scenario in manuscript),0,0,gap_probabilistic,0

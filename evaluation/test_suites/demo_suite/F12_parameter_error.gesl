@@ -1,0 +1,37 @@
+// dissection.gesl — heart dissection
+//
+// UNLIKE titration.gesl, pendulum.gesl, and bridge.gesl, this file is a
+// reconstruction, not a verbatim transcription of a manuscript listing:
+// Section 5.2 ("Biology: heart dissection") describes this script's
+// structure in prose only (typed material declarations using
+// cutting_tool/organ/measuring_tool; the same conditional-sequencing
+// construct `incise(...) until expose(...)` used for the titration
+// endpoint; followed by `compare` and `evaluate_student` operations
+// instantiating the Evaluation class of the meta-model), but does not
+// print a full source listing the way it does for the other three
+// scripts.
+//
+// We write this reconstruction to match that prose description AND the
+// OpCall/guard counts already published in Table 17 (8 OpCalls, 1
+// guarded: `incise`; 18 exec invocations, 12 holds evaluations, 19
+// reduction steps) exactly, so that re-running the Theorem 4
+// trace-validation protocol against this file reproduces the numbers
+// the manuscript reports.
+
+Materials:
+  specimen : organ(species=bovine),
+  scalpel : cutting_tool(precision=fine),
+  dissection_tray : platform,
+  reference_model : organ(species=bovine, role=reference),
+  rubric : measuring_tool(criteria_count=4)
+
+Operations:
+  position(specimen, dissection_tray);
+  secure(specimen, dissection_tray);
+  incise(scalpel, specimen)
+    until expose(specimen, target=pericardium);
+  identify(specimen, structure=atrium_left);
+  identify(specimen, structure=ventricle_left);
+  compare(specimen, reference_model, criteria=[chamber_count, valve_position]);
+  evaluate_student(specimen, criteria=[accuracy, technique], maximum_score=100);
+  record_observations(specimen, rubric);

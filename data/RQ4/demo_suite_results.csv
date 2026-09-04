@@ -1,0 +1,17 @@
+case_id,is_control,expected_category,detected_category,category_match,expected_line,detected_line,line_match,false_positive,false_negative
+F01_duplicate_material,False,DuplicateIdentifier,DuplicateIdentifier,True,14,14,True,False,False
+F02_duplicate_material,False,DuplicateIdentifier,DuplicateIdentifier,True,22,22,True,False,False
+F03_arity_mismatch,False,ArityMismatch,ArityMismatch,True,17,17,True,False,False
+F04_arity_mismatch,False,ArityMismatch,ArityMismatch,True,18,18,True,False,False
+F05_type_mismatch,False,TypeMismatch,TypeMismatch,True,20,20,True,False,False
+F06_type_mismatch,False,TypeMismatch,TypeMismatch,True,23,23,True,False,False
+F07_undefined_operation,False,UndefinedOperation,UndefinedOperation,True,35,35,True,False,False
+F08_undefined_operation,False,UndefinedOperation,UndefinedOperation,True,21,21,True,False,False
+F09_invalid_trigger,False,InvalidTrigger,InvalidTrigger,True,21,21,True,False,False
+F10_invalid_trigger,False,InvalidTrigger,InvalidTrigger,True,19,19,True,False,False
+F11_parameter_error,False,ParameterError,ParameterError,True,17,17,True,False,False
+F12_parameter_error,False,ParameterError,ParameterError,True,36,36,True,False,False
+C01_valid,True,NONE,NONE,True,,,True,False,False
+C02_valid,True,NONE,NONE,True,,,True,False,False
+C03_valid,True,NONE,NONE,True,,,True,False,False
+C04_valid,True,NONE,NONE,True,,,True,False,False

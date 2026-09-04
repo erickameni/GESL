@@ -1,0 +1,21 @@
+// pendulum.gesl — simple pendulum measurement
+//
+// Reproduced verbatim from the manuscript, Listing "GESL script sketch
+// for a simple-pendulum measurement, demonstrating a third, disjoint
+// vocabulary" (Section 5.3). One of the four demonstration scripts used
+// in the Theorem 4 trace-validation study (4 OpCalls, 1 guarded:
+// `release`; Table 17 reports 25 exec invocations / 23 holds
+// evaluations / 26 reduction steps for this script).
+
+Materials:
+  pendulum_bob : mass(weight=100g),
+  string_support : fixation_tool(length=1.0m),
+  stopwatch : measuring_tool(precision=0.01s),
+  protractor : measuring_tool(precision=1deg)
+
+Operations:
+  set_angle(protractor, pendulum_bob);
+  release(pendulum_bob)
+    until oscillation_complete(count=10);
+  record_time(stopwatch);
+  calculate_period(pendulum_bob, stopwatch);

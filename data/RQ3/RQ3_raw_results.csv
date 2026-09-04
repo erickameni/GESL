@@ -1,0 +1,9 @@
+participant_id,order,task,language,time_minutes,loc,errors
+P1,GESL_first,Titration,GESL,22,13,1
+P1,GESL_first,Titration,CSharp,85,268,4
+P2,CSharp_first,Titration,GESL,18,13,0
+P2,CSharp_first,Titration,CSharp,90,268,3
+P3,GESL_first,Dissection,GESL,35,41,2
+P3,GESL_first,Dissection,CSharp,120,587,6
+P4,CSharp_first,Dissection,GESL,30,41,1
+P4,CSharp_first,Dissection,CSharp,115,587,5
